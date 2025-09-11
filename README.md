@@ -20,6 +20,3 @@ Database: MongoDB (Atlas)
 AI API: HuggingFace API
 Image Management API: Cloudinary
   
-
-## 📂 Project Structure
-
