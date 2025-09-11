@@ -16,5 +16,3 @@ Frontend: React, Tailwind CSS
 Backend: Node.js, Express
 Database: MongoDB (Atlas)
 AI API: HuggingFace API Image Management API: Cloudinary
-
-📂 Project Structure
